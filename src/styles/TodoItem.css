@@ -1,0 +1,84 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+
+.todo-item:hover {
+  border-color: var(--accent);
+}
+
+.todo-item.done {
+  opacity: 0.6;
+}
+
+.todo-check {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, background 0.2s;
+  padding: 0;
+}
+
+.todo-check svg {
+  width: 13px;
+  height: 13px;
+  color: #fff;
+}
+
+.todo-check:hover {
+  border-color: var(--success);
+}
+
+.todo-check.checked {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--text);
+  transition: text-decoration 0.2s, color 0.2s;
+  word-break: break-word;
+}
+
+.todo-item.done .todo-text {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.todo-delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 4px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s, background 0.2s;
+}
+
+.todo-delete svg {
+  width: 18px;
+  height: 18px;
+}
+
+.todo-delete:hover {
+  color: var(--danger);
+  background: rgba(239, 68, 68, 0.1);
+}
